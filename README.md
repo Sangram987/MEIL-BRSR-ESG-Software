@@ -318,25 +318,6 @@ http://localhost:5173
 
 Make sure the backend and frontend servers are both running.
 
----
-
-## 🔐 Demo Login Credentials
-
-The backend seed script provides demo accounts for testing.
-
-**Default demo password:** `Password123`
-
-| Email | Role |
-|---|---|
-| r.kumar@meil.in | Group ESG Admin |
-| v.singh@meil.in | BU Manager |
-| s.naik@meil.in | Site Operator |
-| anil@globallogistics.example | Vendor |
-| a.rao@assurance.example | Assurance Auditor |
-
-These credentials are for local demonstration only. Change or disable them before deploying the application in a production environment.
-
----
 
 ## 🔄 Application Workflow
 
